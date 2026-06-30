@@ -46,5 +46,4 @@ After completing this exercise, students should be able to:
 - Only modify the designated practice files.
 - The goal is to understand the conflict resolution process, not to avoid conflicts.
 
-
 Repository Type: Practice Repository
